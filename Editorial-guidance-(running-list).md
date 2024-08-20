@@ -40,7 +40,7 @@ This page is _not_ intended as editorial recommendations for broader use.
 
 ### permit-seeker, proponent, applicant
 * For now, we will use the term "permit-seeker" to refer generically to a member of the public whose end-goal is to secure a Special Uses permit, regardless of their status in application process.
-* We'll use the terms "proponent" or "applicant" only when distinguishing between the two is necessary in context, for example, in the statement, `If your proposal is accepted, you will become an applicant.'
+* We'll use the terms "proponent" or "applicant" only when distinguishing between the two is necessary in context, for example, in the statement, `If your proposal is accepted, you will become an applicant.`
 
 `The permit-seeker downloads a guide from the Forest Service website.`
 
