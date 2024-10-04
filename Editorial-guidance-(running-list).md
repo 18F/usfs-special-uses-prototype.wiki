@@ -1,5 +1,3 @@
-# Editorial guidance (running list)
-
 ## About this page
 This page lists some common terms relevant to this project, and our stylistic approach to writing those terms—for example, whether a term should be capitalized, or how it should be abbreviated.
 
