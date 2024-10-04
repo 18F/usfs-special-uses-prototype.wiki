@@ -8,7 +8,7 @@ State of things
 
 As of October 4, 2024: 18F's initial ~24 week engagement has concluded. 18F has delivered a round of user research, findings and recommendations, a roadmap, and [early working software built](https://special-uses.app.cloud.gov/) around a modestly scoped slice of functionality.
 
-18F and USFS are in negotiations to sign a contract for follow-on work that's expected to begin in 2nd quarter FY25 (early calendar year 2025). 
+There are discussions under way for a possible follow-on engagement that would begin in 2nd quarter FY25.
 
 Vision statement
 ----------------
