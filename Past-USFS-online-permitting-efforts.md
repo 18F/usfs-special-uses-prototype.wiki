@@ -1,3 +1,5 @@
+![Timeline of past USFS modernization efforts](https://raw.githubusercontent.com/18F/usfs-special-uses-prototype/refs/heads/main/docs/USFS%20Special%20Uses%20past%20efforts.png)
+
 ## Open Forest
 
 **Summary:** 18F partnered with USFS to develop the Open Forest platform from August 2016 to June 2019. From June 2019 to March 2021, USFS stewarded Open Forest on their own. 
